@@ -4,7 +4,7 @@
 html,body{margin:0;height:100%;background:radial-gradient(circle at 50% 30%,#3a2a66,var(--bg));overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;overscroll-behavior:none}
 body{display:flex;align-items:center;justify-content:center}
 canvas{height:min(100vh,177.78vw);width:min(100vw,56.25vh);touch-action:none;display:block;border-radius:14px;box-shadow:0 10px 50px #000a;background:#222}
-</style></head><body><canvas id="c"></canvas><script>
+</style></head><body><canvas id="c"></canvas><script>window.onerror=function(m,s,l){var d=document.createElement('div');d.style.cssText='position:fixed;left:0;right:0;top:0;background:#b00020;color:#fff;font:12px monospace;padding:6px;z-index:9';d.textContent='Error: '+m+' (line '+l+') [build v3]';document.body.appendChild(d)};</script><script>
 'use strict';
 const cv=document.getElementById('c'),ctx=cv.getContext('2d'),W=360,H=640,DPR=Math.min(2,window.devicePixelRatio||1);
 cv.width=W*DPR;cv.height=H*DPR;
